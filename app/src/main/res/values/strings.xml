@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电池健康度</string>
+    <string name="check">开始检测</string>
+    <string name="checking">检测中…</string>
+    <string name="grant_shizuku">授权 Shizuku</string>
+    <string name="health_placeholder">--</string>
+    <string name="health_unit">%</string>
+    <string name="label_full">实际满充</string>
+    <string name="label_design">设计容量</string>
+    <string name="label_cycles">循环次数</string>
+    <string name="label_level">当前电量</string>
+    <string name="label_temp">温度</string>
+    <string name="label_voltage">电压</string>
+    <string name="label_status">状态</string>
+    <string name="label_source">数据来源</string>
+    <string name="hint_idle">点开始检测后，会通过 Shizuku 读取电池数据。这台小米如果普通接口读不到，会自动抓取系统日志。</string>
+    <string name="hint_duration">大约需要 2 到 3 分钟，请保持亮屏。</string>
+</resources>
