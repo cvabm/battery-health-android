@@ -17,6 +17,10 @@
 - 70% 到 80%：建议更换电池
 - 70% 以下：建议尽快更换电池
 
+## 下载
+
+安装包在 [Releases](https://github.com/cvabm/battery-health-android/releases)。
+
 ## 编译
 
 ```bash
@@ -24,3 +28,5 @@
 ```
 
 需要本机已安装 Android SDK，并在 `local.properties` 里配置 `sdk.dir`。
+
+推送 `v*` 标签后，GitHub Actions 会编译 APK 并上传到对应 Release。
