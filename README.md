@@ -30,3 +30,9 @@
 需要本机已安装 Android SDK，并在 `local.properties` 里配置 `sdk.dir`。
 
 推送 `v*` 标签后，GitHub Actions 会编译 APK 并上传到对应 Release。
+
+Release 包使用 Android debug 签名，只适合自用安装，不是正式分发版本。
+
+## 许可证
+
+[MIT](LICENSE)
